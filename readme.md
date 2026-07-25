@@ -65,6 +65,15 @@ customer behavior, delivery performance, and seller performance.
   customer satisfaction found in this analysis — see insights.md Q5
 
 
-  ## Project Outcome
+## Project Outcome
+This analysis uncovered two high-leverage business insights: a small 
+but consequential 9.6% of orders arrive late and see review scores 
+collapse from ~4.3 to 2.11, and the platform retains only 3.01% of 
+customers as repeat buyers — together pointing to delivery reliability 
+and post-purchase engagement as the top priorities for sustained growth.
 
-This project demonstrates practical SQL skills by solving real business problems using a relational e-commerce database. The analysis focuses on customer behavior, revenue trends, delivery performance, and customer satisfaction to generate actionable business insights.
+## Contact
+**Vishwanth Chamakura**
+- LinkedIn: [linkedin.com/in/vishwanth-chamakura](https://www.linkedin.com/in/vishwanth-chamakura)
+- Email: chamakuravishwanth@gmail.com
+- GitHub: [github.com/vishu3068](https://github.com/vishu3068)
